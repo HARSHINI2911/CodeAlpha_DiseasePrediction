@@ -1,1 +1,5 @@
-streamlit\nscikit-learn\nxgboost\nshap\njoblib\npandas\nnumpy\nmatplotlib\nseaborn\n
+streamlit
+scikit-learn
+joblib
+pandas
+numpy
